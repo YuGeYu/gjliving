@@ -1,0 +1,16 @@
+name = "goujie-tea-home"
+main = "worker/index.ts"
+compatibility_date = "2026-07-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gjd1"
+database_id = "7cca891a-6c18-41cf-81c3-89e8787ff569"
+
+[[routes]]
+pattern = "gj.600318.xyz"
+custom_domain = true
